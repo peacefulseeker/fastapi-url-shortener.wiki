@@ -1,6 +1,6 @@
 `table-create.json`
 
-```json
+```
 {
     "AttributeDefinitions": [
         {
@@ -86,9 +86,11 @@
         }
     }
 ]
+```
 
 
 `delete FullUrl-index`
+
 ```
 [
     {
@@ -97,7 +99,6 @@
         }
     }
 ]
-
 ```
 
 
@@ -114,7 +115,6 @@ aws dynamodb update-table --endpoint-url http://localhost:7654 \
 
 
 ```
-
 docker build . -t web
 # run app
 docker run --rm -p 8080:8080 \
@@ -131,6 +131,4 @@ docker run --name web --rm -it \
     -e AWS_CLOUDFRONT_DOMAIN=d1nvb8emsymmvr.cloudfront.net \
     -e FRONTEND_ASSETS_VERSION=202410231214_d6a4128 \
     web bash
-```
-
 ```
